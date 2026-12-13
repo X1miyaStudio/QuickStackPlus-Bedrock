@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:item": {
+    "description": {
+      "identifier": "x1miya:sorting_amulet",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:glint": true,
+      "minecraft:icon": "x1miya_sorting_amulet",
+      "minecraft:display_name": {
+        "value": "item.x1miya:sorting_amulet.name"
+      },
+      "minecraft:cooldown": {
+        "category": "x1miya_quickstack",
+        "duration": 1.0
+      }
+    }
+  }
+}

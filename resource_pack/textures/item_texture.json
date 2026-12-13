@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "x1miya_quickstack",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "x1miya_sorting_amulet": {
+      "textures": "textures/items/sorting_amulet"
+    }
+  }
+}

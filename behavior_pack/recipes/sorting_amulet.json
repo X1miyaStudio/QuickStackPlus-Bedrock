@@ -1,0 +1,42 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "x1miya:recipe_sorting_amulet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " C ",
+      "RAR",
+      " H "
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:chain"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "A": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "H": {
+        "item": "minecraft:chest"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "minecraft:chest"
+      }
+    ],
+    "result": {
+      "item": "x1miya:sorting_amulet",
+      "count": 1
+    }
+  }
+}
