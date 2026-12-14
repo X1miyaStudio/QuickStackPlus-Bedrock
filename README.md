@@ -9,12 +9,6 @@
 
 **QuickStack+ (Bedrock)** brings effortless one-tap storage sorting to **Minecraft Bedrock Edition `1.21.60+ / 26.x`** — designed specifically to eliminate tedious manual chest sorting on touchscreens, controllers, and PC! Built on the stable **Bedrock Script API** (`@minecraft/server 1.17.0` + `@minecraft/server-ui 1.3.0`) with **zero passive tick loops** and **zero experimental toggles required**.
 
-[![RealisticNode — 10% Off with code X1MIYA](https://x1miyastudio.github.io/assets/partners/realisticnode_837x80.png)](https://realisticnode.com/x1miya)
-
-*Hosting partner (Affiliate link): Get **10% off** your Minecraft server with **[RealisticNode](https://realisticnode.com/x1miya)** — use promo code **X1MIYA** after clicking the link!*
-
----
-
 ## Key Features
 
 - **Craftable Sorting Amulet:** Craft a reusable, enchanted-glint **Sorting Amulet** with a handcrafted 16×16 pixel-art icon.
